@@ -48,4 +48,4 @@ Ask questions and talk with other Mixpost users on [Discord](https://mixpost.app
 
 ## License
 
-Mixpost Lite is open source software licensed under the [GNU Affero General Public License v3.0](https://github.com/inovector/mixpost/blob/main/LICENSE.md). Mixpost is built and maintained by [Inovector](https://inovector.com).
+Mixpost Lite is open source software licensed under the [GNU Affero General Public License v3.0](https://github.com/inovector/mixpost/blob/main/LICENSE.md). Mixpost is built and maintained by [Inovector](https://inovector.com?utm_source=github&utm_medium=readme&utm_campaign=credits&utm_content=mixpostapp).
