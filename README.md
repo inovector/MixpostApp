@@ -36,13 +36,7 @@ See what it does in the [inovector/mixpost](https://github.com/inovector/mixpost
 
 ## Update
 
-Mixpost Lite updates through Composer, like any other package of this application:
-
-```shell
-composer update inovector/mixpost
-```
-
-The [update guide](https://docs.mixpost.app/lite/updating/) lists the commands to run after it.
+Follow the [update guide](https://docs.mixpost.app/lite/updating/).
 
 ## Community
 
