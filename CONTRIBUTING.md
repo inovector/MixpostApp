@@ -16,7 +16,7 @@ You can also ask on [Discord](https://mixpost.app/discord).
 
 ## Pull requests
 
-We do not accept pull requests in this repository, and they are closed automatically. If you found a bug and know the fix, describe it in an issue in [inovector/mixpost](https://github.com/inovector/mixpost/issues). We will write the change and credit you in the release notes.
+We do not accept pull requests in this repository, so only our team can open them here. If you found a bug and know the fix, describe it in an issue in [inovector/mixpost](https://github.com/inovector/mixpost/issues). We will write the change and credit you in the release notes.
 
 ## Security
 
