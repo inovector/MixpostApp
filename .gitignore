@@ -1,4 +1,17 @@
+*.log
+.DS_Store
+.env
+.env.backup
+.env.production
+.phpactor.json
+.phpunit.result.cache
+/.fleet
+/.idea
+/.nova
 /.phpunit.cache
+/.vscode
+/.zed
+/auth.json
 /node_modules
 /public/build
 /public/hot
@@ -6,27 +19,15 @@
 /storage/*.key
 /storage/mixpost-media
 /vendor
-.env
-.env.backup
-.env.production
-.phpunit.result.cache
 Homestead.json
 Homestead.yaml
-auth.json
-npm-debug.log
-yarn-error.log
-/.fleet
-/.idea
-/.vscode
-.DS_Store
+Thumbs.db
 
+# Ignored in this repository only: `php artisan mixpost:setup-gitignore` removes the lines below
+# from a new install, so the install keeps its lock file, published assets and migrations.
 composer.lock
 public/vendor/mixpost
-public/vendor/mixpost-auth
-public/vendor/horizon
 database/migrations/*
-!database/migrations/2014_10_12_000000_create_users_table.php
-!database/migrations/2014_10_12_100000_create_password_reset_tokens_table.php
-!database/migrations/2019_08_19_000000_create_failed_jobs_table.php
-!database/migrations/2019_08_19_000000_create_failed_jobs_table.php
-!database/migrations/2019_12_14_000001_create_personal_access_tokens_table.php
+!database/migrations/0001_01_01_000000_create_users_table.php
+!database/migrations/0001_01_01_000001_create_cache_table.php
+!database/migrations/0001_01_01_000002_create_jobs_table.php

@@ -1,25 +1,29 @@
 {
     "name": "inovector/mixpostapp",
     "type": "project",
-    "description": "Standalone application with the Laravel Package of Mixpost Lite pre-installed and configured",
-    "keywords": ["mixpost", "mixpost-lite", "inovector"],
+    "description": "Laravel application with Mixpost Lite installed and configured, to run Mixpost Lite on your own server",
+    "keywords": [
+        "mixpost",
+        "mixpost-lite",
+        "social-media-scheduler",
+        "self-hosted",
+        "laravel"
+    ],
     "require": {
-        "php": "^8.2",
-        "guzzlehttp/guzzle": "^7.2",
-        "inovector/mixpost": "^2.2",
-        "inovector/mixpost-auth": "^2.1",
-        "laravel/framework": "^12.0",
-        "laravel/horizon": "^5.15",
-        "laravel/tinker": "^2.8",
-        "league/flysystem-aws-s3-v3": "^3.0",
-        "league/flysystem-sftp-v3": "^3.0"
+        "php": "^8.3",
+        "guzzlehttp/guzzle": "^7.10",
+        "inovector/mixpost": "^3.0",
+        "laravel/framework": "^13.0",
+        "laravel/horizon": "^5.52",
+        "laravel/tinker": "^3.0",
+        "league/flysystem-aws-s3-v3": "^3.0"
     },
     "require-dev": {
-        "fakerphp/faker": "^1.9.1",
-        "mockery/mockery": "^1.4.4",
-        "nunomaduro/collision": "^8.1",
-        "phpunit/phpunit": "^11.1",
-        "spatie/laravel-ignition": "^2.0"
+        "fakerphp/faker": "^1.23",
+        "laravel/pint": "^1.27",
+        "mockery/mockery": "^1.6",
+        "nunomaduro/collision": "^8.6",
+        "phpunit/phpunit": "^12.5.12"
     },
     "autoload": {
         "psr-4": {
@@ -34,14 +38,17 @@
         }
     },
     "scripts": {
+        "test": [
+            "@php artisan config:clear --ansi @no_additional_args",
+            "@php artisan test"
+        ],
         "post-autoload-dump": [
             "Illuminate\\Foundation\\ComposerScripts::postAutoloadDump",
             "@php artisan package:discover --ansi"
         ],
         "post-update-cmd": [
             "@php artisan vendor:publish --tag=laravel-assets --ansi --force",
-            "@php artisan mixpost:publish-assets --force=true",
-            "@php artisan vendor:publish --tag=mixpost-auth-assets --force"
+            "@php artisan mixpost:publish-assets --force=true"
         ],
         "post-root-package-install": [
             "@php -r \"file_exists('.env') || copy('.env.example', '.env');\""
@@ -49,9 +56,12 @@
         "post-create-project-cmd": [
             "@php artisan key:generate --ansi",
             "@php artisan mixpost:setup-gitignore",
-            "@php artisan queue:batches-table",
-            "@php artisan mixpost:publish",
-            "@php artisan storage:link"
+            "@php artisan vendor:publish --tag=mixpost-migrations --ansi",
+            "@php artisan mixpost:publish-assets --force=true",
+            "@php artisan storage:link --ansi"
+        ],
+        "pre-package-uninstall": [
+            "Illuminate\\Foundation\\ComposerScripts::prePackageUninstall"
         ]
     },
     "extra": {
@@ -68,6 +78,6 @@
             "php-http/discovery": true
         }
     },
-    "minimum-stability": "dev",
+    "minimum-stability": "stable",
     "prefer-stable": true
 }
