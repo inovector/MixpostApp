@@ -1,28 +1,51 @@
+<div align="center">
 
-[<img src="./art/logo.svg" alt="Logo Mixpost" />](https://mixpost.app)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./art/logo-dark.svg" />
+  <img src="./art/logo.svg" alt="Mixpost" width="220" />
+</picture>
 
+<h1>The app that installs Mixpost Lite</h1>
 
-# Welcome to Mixpost
+<p>A Laravel application with <strong>Mixpost Lite</strong> already required and configured,<br />so you can install it on your own server with one Composer command.</p>
 
-> [!NOTE]
-> This repository only contains standalone Mixpost.
-> If you're looking for the **Mixpost package**, please refer to the <a href="https://github.com/inovector/mixpost">inovector/mixpost</a> repository.
+**[Mixpost Lite source code](https://github.com/inovector/mixpost)** · [Documentation](https://docs.mixpost.app/lite/)
 
+</div>
 
-Mixpost it's the coolest Self-hosted social media management software. 
+<br />
 
-This package is the Lite version of Mixpost Pro.
+> [!IMPORTANT]
+> **This repository is not the Mixpost source code.** It holds only the empty application around it: the Laravel files, the configuration and the dependencies. Mixpost Lite itself is the [`inovector/mixpost`](https://github.com/inovector/mixpost) package, which Composer installs into `vendor/`.
+>
+> To report a bug, ask a question or suggest a feature, open an issue in [inovector/mixpost](https://github.com/inovector/mixpost/issues), not here.
 
-Easily create, schedule, publish, and manage social media content in one place, with no limits or monthly subscription fees. 
+## What Mixpost Lite is
 
-More details on [mixpost.app](https://mixpost.app/)
+Mixpost Lite is the free, open source edition of Mixpost, a self-hosted tool to schedule and publish social media posts. It publishes to Facebook, X, Mastodon, Bluesky and Pixelfed, and your accounts, posts and media stay on your server.
 
-Join our community:
+See what it does in the [inovector/mixpost](https://github.com/inovector/mixpost) repository.
 
-- [Discord](https://mixpost.app/discord)
-- [Facebook Private Group](https://www.facebook.com/groups/getmixpost)
+## Which way to install
 
-## Installation
+| You want to | Use |
+|---|---|
+| Run Mixpost on a server, the quickest way | [Docker](https://docs.mixpost.app/lite/installation/docker/). You don't need this repository |
+| Run Mixpost as its own PHP application | **This repository**, with the [manual install guide](https://docs.mixpost.app/lite/installation/manual/) |
+| Add Mixpost to a Laravel app you already have | The [`inovector/mixpost`](https://docs.mixpost.app/lite/installation/laravel-package/) package |
 
-Read our [documentation](https://docs.mixpost.app/lite) on how to get started.
+## Update
 
+Follow the [update guide](https://docs.mixpost.app/lite/updating/).
+
+## Community
+
+Ask questions and talk with other Mixpost users on [Discord](https://mixpost.app/discord) or in the [Facebook group](https://www.facebook.com/groups/getmixpost).
+
+## Need more?
+
+[Mixpost Pro](https://mixpost.app/self-hosted?utm_source=github&utm_medium=readme&utm_campaign=upgrade_pro&utm_content=mixpostapp) is the full-featured edition you host yourself, with 12 networks, team workspaces, approvals, the AI Assistant and advanced analytics. If you would rather not run a server, [Mixpost Cloud](https://mixpost.app/pricing?utm_source=github&utm_medium=readme&utm_campaign=try_cloud&utm_content=mixpostapp) is hosted by us.
+
+## License
+
+Mixpost Lite is open source software licensed under the [GNU Affero General Public License v3.0](https://github.com/inovector/mixpost/blob/main/LICENSE.md). Mixpost is built and maintained by [Inovector](https://inovector.com?utm_source=github&utm_medium=readme&utm_campaign=credits&utm_content=mixpostapp).
